@@ -1,0 +1,8 @@
+{
+  "name": "شیمورا اکسسوری",
+  "description": "پیش‌نمایش فروشگاه اینترنتی شیمورا اکسسوری—فروش آنلاین انواع اکسسوری،",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

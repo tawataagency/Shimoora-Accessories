@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#f8fbff"/>
+      <stop offset="100%" stop-color="#e8f1fb"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eef3f8"/>
+      <stop offset="35%" stop-color="#b9c8d8"/>
+      <stop offset="65%" stop-color="#f5f8fc"/>
+      <stop offset="100%" stop-color="#8da2b8"/>
+    </linearGradient>
+    <linearGradient id="gem" x1="20%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#dbeeff"/>
+      <stop offset="45%" stop-color="#8ab8e6"/>
+      <stop offset="100%" stop-color="#5a88b8"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#406285" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <ellipse cx="200" cy="296" rx="92" ry="18" fill="#4f749c" opacity="0.12"/>
+  <g filter="url(#shadow)">
+    <!-- Ring Band -->
+    <ellipse cx="200" cy="224" rx="76" ry="64" stroke="url(#metal)" stroke-width="16"/>
+    <ellipse cx="200" cy="224" rx="76" ry="64" stroke="#ffffff" stroke-width="2" stroke-opacity="0.65" stroke-dasharray="110 280" stroke-dashoffset="40"/>
+    <!-- Prong Base -->
+    <rect x="174" y="148" width="52" height="18" rx="9" fill="url(#metal)"/>
+    <!-- Side mini crystals -->
+    <circle cx="152" cy="166" r="7" fill="#d9ecff" stroke="#8aa5bf" stroke-width="2"/>
+    <circle cx="248" cy="166" r="7" fill="#d9ecff" stroke="#8aa5bf" stroke-width="2"/>
+    <!-- Heart Crystal Stone -->
+    <path d="M200 176 C198 176 154 146 154 114 C154 96 168 84 184 84 C193 84 198 89 200 94 C202 89 207 84 216 84 C232 84 246 96 246 114 C246 146 202 176 200 176Z" fill="url(#gem)" stroke="#ffffff" stroke-width="3"/>
+    <!-- Facets -->
+    <path d="M200 98 L178 122 L200 162 L222 122 Z" fill="#ffffff" opacity="0.28"/>
+    <path d="M168 106 L186 116 L176 130 Z" fill="#ffffff" opacity="0.45"/>
+    <!-- Sparkles -->
+    <path d="M266 96 L269 106 L279 109 L269 112 L266 122 L263 112 L253 109 L263 106 Z" fill="#7aa7d6" opacity="0.8"/>
+    <path d="M126 126 L128 132 L134 134 L128 136 L126 142 L124 136 L118 134 L124 132 Z" fill="#9bc0e6" opacity="0.75"/>
+  </g>
+</svg>

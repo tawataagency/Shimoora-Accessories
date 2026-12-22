@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="72%">
+      <stop offset="0%" stop-color="#f9fcff"/>
+      <stop offset="100%" stop-color="#e7f0fa"/>
+    </radialGradient>
+    <linearGradient id="lens" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9dc3e8" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#5880ab" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#2f4d6e" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#eef3f8"/>
+      <stop offset="50%" stop-color="#9cb0c5"/>
+      <stop offset="100%" stop-color="#d7e2ed"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="12" flood-color="#2a4666" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <ellipse cx="200" cy="276" rx="138" ry="16" fill="#3a5e82" opacity="0.12"/>
+  <g filter="url(#shadow)">
+    <!-- Temples behind -->
+    <path d="M58 178 L112 132 L144 132" stroke="url(#frame)" stroke-width="5.5" stroke-linecap="round" opacity="0.7"/>
+    <path d="M342 178 L288 132 L256 132" stroke="url(#frame)" stroke-width="5.5" stroke-linecap="round" opacity="0.7"/>
+    <!-- Left Lens -->
+    <path d="M56 176 C58 156 80 150 120 152 C158 154 176 162 178 184 C180 218 158 238 118 238 C76 238 54 214 56 176 Z" fill="url(#lens)" stroke="url(#frame)" stroke-width="7"/>
+    <!-- Right Lens -->
+    <path d="M344 176 C342 156 320 150 280 152 C242 154 224 162 222 184 C220 218 242 238 282 238 C324 238 346 214 344 176 Z" fill="url(#lens)" stroke="url(#frame)" stroke-width="7"/>
+    <!-- Bridge -->
+    <path d="M178 178 Q200 162 222 178" stroke="url(#frame)" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="M180 168 L220 168" stroke="url(#frame)" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Reflection Gloss -->
+    <path d="M84 168 L118 164 L96 218 L72 214 Z" fill="#ffffff" opacity="0.26"/>
+    <path d="M250 168 L284 164 L262 218 L238 214 Z" fill="#ffffff" opacity="0.26"/>
+    <!-- Tiny Heart Temple Accent -->
+    <circle cx="62" cy="176" r="4" fill="#d9ecff" stroke="#85a1bd" stroke-width="1.5"/>
+    <circle cx="338" cy="176" r="4" fill="#d9ecff" stroke="#85a1bd" stroke-width="1.5"/>
+  </g>
+</svg>

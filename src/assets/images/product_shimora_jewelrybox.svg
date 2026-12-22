@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="72%">
+      <stop offset="0%" stop-color="#f9fbff"/>
+      <stop offset="100%" stop-color="#e7f1fb"/>
+    </radialGradient>
+    <linearGradient id="velvetTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c9e0f7"/>
+      <stop offset="100%" stop-color="#92b9e2"/>
+    </linearGradient>
+    <linearGradient id="velvetSide" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#87b0dc"/>
+      <stop offset="100%" stop-color="#6089b8"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#335376" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <ellipse cx="200" cy="306" rx="124" ry="20" fill="#4f749c" opacity="0.13"/>
+  <g filter="url(#shadow)">
+    <!-- Box Lower Body -->
+    <rect x="86" y="162" width="228" height="128" rx="34" fill="url(#velvetSide)"/>
+    <!-- Zipper Band -->
+    <rect x="84" y="212" width="232" height="10" rx="5" fill="#dfe8f2"/>
+    <rect x="84" y="215.5" width="232" height="3" fill="#9fb2c7" stroke-dasharray="5 5"/>
+    <!-- Lid -->
+    <rect x="86" y="114" width="228" height="104" rx="34" fill="url(#velvetTop)" stroke="#e8f3ff" stroke-width="2"/>
+    <!-- Quilted stitch outline -->
+    <rect x="108" y="130" width="184" height="72" rx="22" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.55" stroke-dasharray="6 5"/>
+    <!-- Satin Bow On Top -->
+    <path d="M200 164 C180 144 146 138 148 162 C150 182 182 174 200 168 Z" fill="#f3f8ff" stroke="#a6c3e0" stroke-width="1.5"/>
+    <path d="M200 164 C220 144 254 138 252 162 C250 182 218 174 200 168 Z" fill="#f3f8ff" stroke="#a6c3e0" stroke-width="1.5"/>
+    <path d="M196 170 L178 202 L190 198 L200 174 Z" fill="#e6f1fc"/>
+    <path d="M204 170 L222 202 L210 198 L200 174 Z" fill="#e6f1fc"/>
+    <circle cx="200" cy="166" r="8" fill="#ffffff" stroke="#a6c3e0" stroke-width="1.5"/>
+    <!-- Silver Heart Zipper Pull -->
+    <circle cx="294" cy="217" r="6" fill="#f3f7fc" stroke="#859eb8" stroke-width="2"/>
+    <path d="M294 236 C293 236 284 229 284 223 C284 219 287 217 290 217 C292 217 293 218 294 219 C295 218 296 217 298 217 C301 217 304 219 304 223 C304 229 295 236 294 236 Z" fill="#eef4fb" stroke="#7d98b5" stroke-width="1.5"/>
+  </g>
+</svg>
